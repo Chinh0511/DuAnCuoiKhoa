@@ -29,7 +29,7 @@ onUnauthorized(() => {
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/DuAnCuoiKhoa">
       <Provider store={store}>
         <Routes>
           <Route element={<HomeTemplate />}>
